@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Contactos Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestor de Contactos</h1>
+    </header>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <button onclick="showSection('home')">🏠 Inicio</button>
+            <button onclick="showSection('contacts')">👥 Ver Contactos</button>
+            <button onclick="showSection('favorites')">⭐ Mis Favoritos</button>
+            <button onclick="showSection('manage')">⚙️ Gestionar</button>
+        </aside>
+
+        <main class="content">
+            
+            <section id="home-section" class="view">
+                <h2>Bienvenido a tu Gestor de contactos</h2>
+                <p>En tu menú de la izquierda podrás ver tus contactos y gestionarlos.</p>
+                <div class="welcome-card">
+                    <p>Total de contactos registrados: <span id="totalCount">0</span></p>
+                </div>
+            </section>
+
+            <section id="contacts-section" class="view hidden">
+                <h2>Directorio de Contactos</h2>
+                
+                <div class="header-actions">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Buscar por nombre o email...">
+                    </div>
+                    
+                    <button id="btnOpenForm" class="btn-new-contact" onclick="toggleRegistrationForm()">
+                        + Nuevo Contacto
+                    </button>
+                </div>
+                
+                <div id="registrationContainer" class="form-container hidden">
+                    <h3>Registrar Nuevo Contacto</h3>
+                    <form id="contactForm">
+                 <input type="text" id="name" placeholder="Nombre completo" minlength="3" maxlength="40" required>
+    
+                 <input type="text" id="phone" placeholder="Teléfono (10 dígitos)" maxlength="10" required 
+                     onkeypress="return event.charCode >= 48 && event.charCode <= 57">
+    
+                 <input type="email" id="email" placeholder="Correo electrónico" required>
+    
+                 <input type="url" id="photo" placeholder="URL de la foto (Opcional)">
+    
+    <div class="form-buttons">
+        <button type="submit" id="submitBtn">Guardar Contacto</button>
+        <button type="button" class="btn-cancel-form" onclick="toggleRegistrationForm()">Cancelar</button>
+    </div>
+</form>
+                </div>
+
+                <div id="contactList" class="list-container"></div>
+            </section>
+
+            <section id="favorites-section" class="view hidden">
+                <h2>Contactos Favoritos</h2>
+                <div id="favoritesList" class="list-container"></div>
+            </section>
+
+            <section id="manage-section" class="view hidden">
+                <h2>Administrar Directorio</h2>
+                <p>Aquí puedes editar o eliminar tus contactos existentes.</p>
+                <div id="manageList" class="list-container"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="customAlert" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-header">Aviso del Sistema</div>
+            <div class="modal-body" id="alertMessage"></div>
+            <div class="modal-footer">
+                <button onclick="closeAlert()">Entendido</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="confirmDeleteModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-header">Confirmar Eliminación</div>
+            <div class="modal-body">
+                ¿Estás seguro de eliminar este contacto? Esta acción no se puede deshacer.
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancel" onclick="closeDeleteModal()">Cancelar</button>
+                <button class="btn-danger" id="confirmDeleteBtn">Eliminar ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

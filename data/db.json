@@ -1,0 +1,81 @@
+{
+  "contacts": [
+    {
+      "id": 1775484754364,
+      "name": "Jorge",
+      "phone": "4491234567",
+      "email": "dssd@dadaf",
+      "photo": "https://img.freepik.com/foto-gratis/joven-hombre-guapo-camiseta-informal-sobre-fondo-azul-cara-feliz-sonriendo-brazos-cruzados-mirando-camara-persona-positiva_839833-12963.jpg?semt=ais_incoming&w=740&q=80",
+      "favorite": false
+    },
+    {
+      "id": 1775484835382,
+      "name": "Pau",
+      "phone": "4493658597",
+      "email": "wendy@234hola",
+      "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzYbOQuzEboWx93PjQD4ElgfhE1vnweqcHg&s",
+      "favorite": false
+    },
+    {
+      "id": 1775485376049,
+      "name": "Hugo",
+      "phone": "4495879458",
+      "email": "hugo@8989",
+      "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzYbOQuzEboWx93PjQD4ElgfhE1vnweqcHg&s",
+      "favorite": false
+    },
+    {
+      "id": 1775489379546,
+      "name": "Alannnn",
+      "phone": "9846656565",
+      "email": "dssd@dadaf",
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "favorite": false
+    },
+    {
+      "id": 1775580152606,
+      "name": "Brandon",
+      "phone": "4494062345",
+      "favorite": false,
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+      "id": 1775580199300,
+      "name": "Br",
+      "phone": "4494062345",
+      "favorite": false,
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+      "id": 1775580247114,
+      "name": "Br",
+      "phone": "4494062345",
+      "favorite": false,
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+      "id": 1775580700556,
+      "name": "Alex Ramirez",
+      "phone": "4493636238",
+      "email": "st4844@utr.edu.mx",
+      "favorite": false,
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+      "id": 1775580715749,
+      "name": "Alex Ramirez",
+      "phone": "4493636238",
+      "email": "st4844@utr.edu.mx",
+      "favorite": false,
+      "photo": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+    },
+    {
+      "id": 1775584249185,
+      "name": "Alex Ramirez",
+      "phone": "4493636235",
+      "email": "alejandroramirezdavila20@gmail.com",
+      "favorite": true,
+      "photo": "https://th.bing.com/th/id/OIP..."
+    }
+  ]
+}
